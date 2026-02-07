@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component with Category enum typing for state management and component props.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations with proper Category enum usage and bigint type handling for cart calculations.",
+  "frontend/src/components/Header.tsx": "Sticky header component with brand logo, name in Hindi, and shopping cart button with item count badge.",
+  "frontend/src/components/Hero.tsx": "Hero section with brand messaging in Hindi, trust badges (100% Original, Fast Delivery, Best Quality), and banner image.",
+  "frontend/src/components/CategoryTabs.tsx": "Tab navigation component using Category enum from backend for type-safe category filtering.",
+  "frontend/src/components/ProductGrid.tsx": "Grid layout component with proper Category enum typing for product filtering.",
+  "frontend/src/components/ProductCard.tsx": "Individual product card showing image, name, description, price, ratings, badges (Best Seller, Limited Stock), and add to cart button.",
+  "frontend/src/components/ProductDetailDialog.tsx": "Full product details modal with image gallery, reviews display, review submission form, and product recommendations section.",
+  "frontend/src/components/CartDrawer.tsx": "Side drawer for shopping cart with proper type conversion from number to bigint for backend CartItem compatibility.",
+  "frontend/src/components/DiscountsSection.tsx": "Section displaying active discount offers with percentage badges in an attractive gradient background.",
+  "frontend/src/components/Footer.tsx": "Footer with brand info, category links, customer service links, social media icons, and caffeine.ai attribution.",
+  "frontend/src/lib/cartStore.ts": "Zustand store with persistence for managing shopping cart state including add, remove, update quantity, and clear operations.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring purple/magenta primary colors for fashion brand aesthetic in both light and dark modes."
+}
